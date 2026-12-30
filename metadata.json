@@ -1,0 +1,6 @@
+{
+  "name": "Binokor",
+  "description": "Binokor: 25+ elektr, santexnika va qurilish jihozlari, 3D vitrina, jonli animatsiyali tafsilotlar va QR chekli rasmiylashtirish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
